@@ -19,6 +19,6 @@ Not included:
 - live runtime code
 - private keys
 - API keys
-- continuation-token issuance internals
+- continuation artifact internals
 - operational secrets
 - partner-specific integration details

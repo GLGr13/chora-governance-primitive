@@ -14,6 +14,6 @@ Not safe to publish:
 - private/public key material from live systems
 - API keys or environment files
 - live endpoint credentials
-- token generation scripts
+- continuation artifact generation internals
 - enforcement implementation details
 - partner-specific operational integration internals
